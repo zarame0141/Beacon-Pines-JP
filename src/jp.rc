@@ -1,0 +1,26 @@
+#pragma code_page(65001)
+LANGUAGE 0x11, 0x01
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS 0x40004
+FILETYPE 2
+BEGIN
+ BLOCK "StringFileInfo"
+ BEGIN
+  BLOCK "041104B0"
+  BEGIN
+   VALUE "CompanyName", "zarame0141\0"
+   VALUE "FileDescription", "Beacon Pines 日本語化 https://zarame0141.github.io/Beacon-Pines-JP/\0"
+   VALUE "FileVersion", "1.0.0.0\0"
+   VALUE "OriginalFilename", "BeaconJP.dll\0"
+   VALUE "ProductName", "Beacon Pines JP\0"
+   VALUE "ProductVersion", "1.0.0.0\0"
+  END
+ END
+ BLOCK "VarFileInfo"
+ BEGIN
+  VALUE "Translation", 0x0411, 1200
+ END
+END
+
